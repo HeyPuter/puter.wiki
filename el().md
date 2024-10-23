@@ -19,7 +19,9 @@ my_div.innerText = 'some text';
 
 Using `el()`, we can do the same as above like this:
 ```javascript
-const my_div = el('div.my-class', { text: 'hello world' });
+const my_div = el('div.my-class', {
+  text: 'hello world'
+});
 ```
 
 That's a lot nicer, isn't it?
