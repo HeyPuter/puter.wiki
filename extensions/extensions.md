@@ -30,7 +30,7 @@ extension.get('/hello-puter', (req, res) => {
 });
 
 // Extensions can listen to events and manipulate Puter's behavior
-extension.on('core.validate.email', event => {
+extension.on('core.email.validate', event => {
     if ( event.email.includes('evil') ) {
         event.allow = false;
     }
