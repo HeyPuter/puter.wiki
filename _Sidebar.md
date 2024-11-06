@@ -8,6 +8,6 @@
 
 ### Extension API
 
-- [extensions](./extensions/index)
-- [events](./extensions/events)
-- [definitions](./extensions/definitions)
+- [extensions](./ex_extensions)
+- [events](./ex_events)
+- [definitions](./ex_definitions)
