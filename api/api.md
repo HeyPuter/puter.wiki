@@ -737,7 +737,7 @@ await (await fetch("http://puter.localhost:4100/acl/stat-user-user", {
   },
   body: JSON.stringify({
       user: 'ed3',
-      resource: '/admin/Desktop/share_test.txt'
+      resource: '/admin/Desktop/shared_dir/sub_dir/share_test.txt'
   }),
   method: "POST",
 })).json();
