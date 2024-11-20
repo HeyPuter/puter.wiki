@@ -700,6 +700,97 @@ A type-tagged object, either of type `api:status-report` or `api:error`
 }
 ```
 
+# ACL Endpoints
+
+## POST `/acl/stat-user-user` (auth required)
+
+Reports permissions that the current user has granted to the specified user
+on the specified file, or any affecting parents of the file.
+
+The response contains a property called `permissions` which holds an object.
+This object has file path keys, and each value is a list of permissions
+granted on the respective file path. Typically there will only be one
+permission per path if all access to shared resources was granted via
+ACLService. It is possible to grant redundant permissions (i.e. both read and
+write on the same file) via PermissionService directly. In this case, ACL
+treats the most permissive permission as the effective permission. Any
+further action through ACLService (ex: via `/acl/set-user-user`) will result
+in redundant permissions being removed.
+
+### Parameters
+
+- **user:** _- required_
+  - **accepts:** `string`
+    username of the holder of permissions issued by the
+    current user
+- **resource:** _- required_
+  - **accepts:** `string`
+    path or UUID of a file
+
+### Request Example
+
+```javascript
+await (await fetch("http://puter.localhost:4100/acl/stat-user-user", {
+  headers: {
+    "Content-Type": "application/json",
+    "Authorization": `Bearer ${puter.authToken}`,
+  },
+  body: JSON.stringify({
+      user: 'ed3',
+      resource: '/admin/Desktop/share_test.txt'
+  }),
+  method: "POST",
+})).json();
+```
+
+### Response Example
+
+```json
+{
+    "permissions": {
+        "/admin/Desktop/shared_dir/sub_dir/share_test.txt": [
+            "fs:940685b5-5e96-4922-80b0-5504c417e1d6:write"
+        ],
+        "/admin/Desktop/shared_dir": [
+            "fs:fc35cce1-0b1a-44ed-8b60-21455decd99c:read"
+        ]
+    }
+}
+```
+
+## POST `/acl/set-user-user` (auth required)
+
+Revokes and/or grants permissions on a file to the specified user according
+to the specified desired access mode.
+
+### Parameters
+
+- **user:** _- required_
+  - **accepts:** `string`
+    This is the user accessing the file.
+    Permissions between the current user (the issuer),
+    and this specified user (the holder), will be modified to
+    achieve the desired access mode.
+- **resource:** _- required_
+  - **accepts:** `string`
+    path or UUID of a file
+- **mode:** _- required_
+  - **accepts:** `string`
+    The desired access mode; `read`, `write`, `see`, or `list`.
+- **options:** _- optional_
+  - **accepts:** `object`
+    This is an options object with the following parameters:
+    - **only_if_higher** -
+      If this is set to `true`, access will only be modified if
+      the user doesn't have equivalent or higher access to the
+      resource already. If the user has equivalent or higher
+      access due to a parent directory, the permission will
+      still be set on the resource.
+
+### Example
+
+```
+
 # Type-Tagged Objects
 
 ```js
