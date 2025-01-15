@@ -428,6 +428,13 @@ can't be determined).
   - **accepts:** `bool`
   - **description:**
     when true, only validation will occur
+- **metadata:** _- optional_
+  - **accepts:** `object`
+    The metadata object can hold arbitrary properties
+    related to the share. A special property named
+    `message` will result in a message being shared
+    in email notifications and in the `fields` attribute
+    of desktop notifications.
     
 ### Response
 
