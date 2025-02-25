@@ -1,8 +1,8 @@
 ## General
 
-* [Index (README.md)](README)
 * [Documentation Scratchpad](scratch)
 * [Meta Documentation](docmeta)
+* [Puter Documentation](Home)
 * [Puter in Production](prod)
 * [Testing with Email](testing_with_email)
 

@@ -4,6 +4,10 @@
 - [Domain Setup](self_hosters-domains)
 - [Support Levels](self_hosters-support)
 
+## App Developer Links
+- [developer.puter.com](https://developer.puter.com)
+- [docs.puter.com](https://docs.puter.com)
+
 ## Contributor Documentation
 
 ### Where to Start

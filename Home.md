@@ -1,5 +1,39 @@
-# Puter Repository Wiki
+# Puter Documentation
 
-## Developer Links
-- [developer.puter.com](https://developer.puter.com).
-- [docs.puter.com](https://docs.puter.com).
+## Users
+
+If you have general questions about using [Puter](https://puter.com),
+our [community Discord](https://discord.gg/PQcx7Teh8u) and
+[subreddit](https://www.reddit.com/r/puter/) are good places
+to ask questions.
+
+## Deployers
+
+- [Hosting Instructions](self_hosters-instructions)
+- [Domain Setup](self_hosters-domains)
+- [Support Levels](self_hosters-support)
+
+## App Developer Links
+- [developer.puter.com](https://developer.puter.com)
+- [docs.puter.com](https://docs.puter.com)
+- share your apps on [Reddit](https://www.reddit.com/r/puter/) or
+  [Discord](https://discord.gg/PQcx7Teh8u)
+
+## Contributor Documentation
+
+### Where to Start
+
+Start with [Repo Structure and Tooling](contributors-structure).
+
+### Index
+
+- **Conventions**
+  - [Repo Structure and Tooling](contributors-structure)
+    - How directories and files are organized in our GitHub repo
+    - What tools are used to build parts of Puter
+  - [Comment Prefixes](contributors-comment_prefixes)
+    - A convention we use for line comments in code
+
+- [Frontend Documentation](/src/gui/doc)
+- [Backend Documentation](/src/backend/doc)
+- [Extensions](contributors-extensions-)
