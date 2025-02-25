@@ -1,8 +1,7 @@
 ## General
 
-* [Documentation Scratchpad](scratch)
+* [Home](Home)
 * [Meta Documentation](docmeta)
-* [Puter Documentation](Home)
 * [Puter in Production](prod)
 * [Testing with Email](testing_with_email)
 
@@ -57,6 +56,7 @@
 * [Puter Kernel Moduels and Services](src-backend-contributors-modules)
 
 #### Features
+* [Batch and Symlinks](src-backend-features-batch_and_symlinks)
 * [Protected Apps and Subdomains](src-backend-features-protected_apps)
 * [Service Scripts](src-backend-features-service_scripts)
 
