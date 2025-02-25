@@ -1,13 +1,96 @@
-### Init
+## General
 
-- [Home](.)
+* [Index (README.md)](README)
+* [Documentation Scratchpad](scratch)
+* [Meta Documentation](docmeta)
+* [Puter in Production](prod)
+* [Testing with Email](testing_with_email)
 
-### Utilities
+## API
+* [Index (README.md)](api-README)
+* [Group Endpoints](api-group)
+* [Notification Endpoints](api-notifications)
+* [Share Endpoints](api-share)
+* [Type-Tagged Objects](api-type_tagged)
 
-- [el()](./el())
+### Concepts
+* [Share Links](api-concepts-share_link)
 
-### Extension API
+### Types
+* [`{"$": "app-share"}` - File Share](api-types-app_share)
+* [`{"$": "file-share"}` - File Share](api-types-file_share)
 
-- [extensions](./ex_extensions)
-- [events](./ex_events)
-- [definitions](./ex_definitions)
+## For Contributors
+* [Comment Prefixes](contributors-comment_prefixes)
+* [contributors vscode](contributors-vscode)
+* [Puter Extensions](contributors-extensions)
+* [Repository Structure and Tooling](contributors-structure)
+
+### Extensions
+* [Index (README.md)](contributors-extensions-README)
+* [contributors extensions definitions](contributors-extensions-definitions)
+* [contributors extensions events](contributors-extensions-events)
+
+## Devmeta
+* [Track Comments](devmeta-track_comments)
+
+## Planning
+* [Micro Modules](planning-micro_modules)
+* [planning alternatives_to_$](planning-alternatives_to_$)
+
+## Self_hosters
+* [Configuring Domains for Self-Hosted Puter](self_hosters-domains)
+* [First Run Issues](self_hosters-first_run_issues)
+* [self_hosters support](self_hosters-support)
+* [Self-Hosting Puter](self_hosters-instructions)
+
+## Src
+
+### Backend
+* [Index (README.md)](src-backend-README)
+* [How to Make a Puter Driver](src-backend-howto_make_driver)
+* [Puter Kernel Documentation](src-backend-Kernel)
+
+#### For Contributors
+* [Puter Backend - Directory Structure](src-backend-contributors-structure)
+* [Puter Backend Boot Sequence](src-backend-contributors-boot_sequence)
+* [Puter Kernel Moduels and Services](src-backend-contributors-modules)
+
+#### Features
+* [Protected Apps and Subdomains](src-backend-features-protected_apps)
+* [Service Scripts](src-backend-features-service_scripts)
+
+#### Lists_of_things
+* [Permissions](src-backend-lists_of_things-list_of_permissions)
+* [Types for Type-Tagged Objects](src-backend-lists_of_things-list_of_tto_types)
+
+#### Notes
+* [src backend notes 2024_10_03_email_in_use_checks](src-backend-notes-2024_10_03_email_in_use_checks)
+
+#### Src
+
+##### Modules
+
+###### Puterai
+* [src backend src modules puterai requests](src-backend-src-modules-puterai-requests)
+
+###### Test_drivers
+* [src backend src modules test_drivers requests](src-backend-src-modules-test_drivers-requests)
+
+### Gui
+* [el()](src-gui-el())
+* [src gui webpack_attempts](src-gui-webpack_attempts)
+
+### Phoenix
+* [Missing POSIX Functionality](src-phoenix-missing_posix)
+* [Puter Terminal Parser](src-phoenix-parser)
+
+## Tools
+
+### Api_tester
+* [Cartesian Tests](tools-api_tester-cartesian)
+
+## Uncategorized
+* [Index (README.md)](uncategorized-README)
+* [Notes about ES6 Class Syntax](uncategorized-es6_note)
+* [Puter Mods](uncategorized-puter_mods)

@@ -1,0 +1,24 @@
+## User Documentation
+
+- [Hosting Instructions](self_hosters-instructions)
+- [Domain Setup](self_hosters-domains)
+- [Support Levels](self_hosters-support)
+
+## Contributor Documentation
+
+### Where to Start
+
+Start with [Repo Structure and Tooling](contributors-structure).
+
+### Index
+
+- **Conventions**
+  - [Repo Structure and Tooling](contributors-structure)
+    - How directories and files are organized in our GitHub repo
+    - What tools are used to build parts of Puter
+  - [Comment Prefixes](contributors-comment_prefixes)
+    - A convention we use for line comments in code
+
+- [Frontend Documentation](/src/gui/doc)
+- [Backend Documentation](/src/backend/doc)
+- [Extensions](contributors-extensions-)

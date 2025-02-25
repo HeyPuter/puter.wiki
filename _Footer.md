@@ -1,5 +1,13 @@
 <hr />
 
-You are reading documentation for the open-source repository of [Puter](https://puter.com).
+**This wiki is generated from the repository. Do not edit files  the wiki.**
 
-Getting started on localhost is as simple as `git clone` `npm install` `npm start`.
+You are reading documentation for [Puter](https://puter.com), an open-source
+high-level operating system.
+
+Getting started with Puter on localhost is as simple as:
+```sh
+git clone https://github.com/HeyPuter/puter.git
+npm install
+npm run start
+```
