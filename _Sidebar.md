@@ -39,7 +39,9 @@
 
 ## Self_hosters
 * [Configuring Domains for Self-Hosted Puter](self_hosters-domains)
+* [Configuring Puter](self_hosters-config)
 * [First Run Issues](self_hosters-first_run_issues)
+* [self_hosters config_values](self_hosters-config_values)
 * [self_hosters support](self_hosters-support)
 * [Self-Hosting Puter](self_hosters-instructions)
 

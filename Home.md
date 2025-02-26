@@ -15,6 +15,7 @@ to ask questions.
 ## Deployers
 
 - [Hosting Instructions](self_hosters-instructions)
+- [Configuration](self_hosters-config)
 - [Domain Setup](self_hosters-domains)
 - [Support Levels](self_hosters-support)
 
