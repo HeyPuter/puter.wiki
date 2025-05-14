@@ -1,12 +1,14 @@
 ## General
 
 * [Home](Home)
+* [Documentation for Robots](AI)
 * [Meta Documentation](docmeta)
 * [Puter in Production](prod)
 * [Testing with Email](testing_with_email)
 
 ## API
 * [Index (README.md)](api-README)
+* [api drivers](api-drivers)
 * [Group Endpoints](api-group)
 * [Notification Endpoints](api-notifications)
 * [Share Endpoints](api-share)
@@ -22,6 +24,7 @@
 ## For Contributors
 * [Comment Prefixes](contributors-comment_prefixes)
 * [contributors vscode](contributors-vscode)
+* [Local Email Testing](contributors-email_testing)
 * [Puter Extensions](contributors-extensions)
 * [Repository Structure and Tooling](contributors-structure)
 
@@ -42,6 +45,7 @@
 * [Configuring Puter](self_hosters-config)
 * [First Run Issues](self_hosters-first_run_issues)
 * [self_hosters config_values](self_hosters-config_values)
+* [self_hosters credit_context](self_hosters-credit_context)
 * [self_hosters support](self_hosters-support)
 * [Self-Hosting Puter](self_hosters-instructions)
 
@@ -53,6 +57,7 @@
 * [Puter Kernel Documentation](src-backend-Kernel)
 
 #### For Contributors
+* [Backend Style](src-backend-contributors-coding_style)
 * [Puter Backend - Directory Structure](src-backend-contributors-structure)
 * [Puter Backend Boot Sequence](src-backend-contributors-boot_sequence)
 * [Puter Kernel Moduels and Services](src-backend-contributors-modules)
@@ -74,7 +79,13 @@
 ##### Modules
 
 ###### Puterai
-* [src backend src modules puterai requests](src-backend-src-modules-puterai-requests)
+* [Index (README.md)](src-backend-src-modules-puterai-README)
+* [Configuring AI Services](src-backend-src-modules-puterai-ai_services_config)
+* [PuterAI API Request Examples](src-backend-src-modules-puterai-api_examples)
+* [src backend src modules puterai config](src-backend-src-modules-puterai-config)
+
+####### For Contributors
+* [AI Usage Testing and Reporting](src-backend-src-modules-puterai-contributors-ai_usage_testing)
 
 ###### Test_drivers
 * [src backend src modules test_drivers requests](src-backend-src-modules-test_drivers-requests)
