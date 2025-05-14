@@ -56,6 +56,10 @@
 * [How to Make a Puter Driver](src-backend-howto_make_driver)
 * [Puter Kernel Documentation](src-backend-Kernel)
 
+#### A_and_A
+* [Authentication Documentation](src-backend-A_and_A-auth)
+* [Permission Documentation](src-backend-A_and_A-permission)
+
 #### For Contributors
 * [Backend Style](src-backend-contributors-coding_style)
 * [Puter Backend - Directory Structure](src-backend-contributors-structure)
