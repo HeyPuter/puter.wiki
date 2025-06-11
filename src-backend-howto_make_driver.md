@@ -235,3 +235,8 @@ to verify permisison is granted.
 ```json
 "Hello World, tell me about updog!"
 ```
+
+## Part 8: Next Steps
+
+- [Access Configuration](src-backend-services-config)
+- [Output Logs](src-backend-services-log)

@@ -45,7 +45,6 @@
 * [Configuring Puter](self_hosters-config)
 * [First Run Issues](self_hosters-first_run_issues)
 * [self_hosters config_values](self_hosters-config_values)
-* [self_hosters credit_context](self_hosters-credit_context)
 * [self_hosters support](self_hosters-support)
 * [Self-Hosting Puter](self_hosters-instructions)
 
@@ -68,6 +67,7 @@
 
 #### Features
 * [Batch and Symlinks](src-backend-features-batch_and_symlinks)
+* [Metered Services and Cost Management](src-backend-features-metered_services)
 * [Protected Apps and Subdomains](src-backend-features-protected_apps)
 * [Service Scripts](src-backend-features-service_scripts)
 
@@ -75,8 +75,17 @@
 * [Permissions](src-backend-lists_of_things-list_of_permissions)
 * [Types for Type-Tagged Objects](src-backend-lists_of_things-list_of_tto_types)
 
+#### Modules
+
+##### Puterai
+* [Index (README.md)](src-backend-modules-puterai-README)
+
 #### Notes
 * [src backend notes 2024_10_03_email_in_use_checks](src-backend-notes-2024_10_03_email_in_use_checks)
+
+#### Services
+* [Logging in Services](src-backend-services-log)
+* [Service Configuration](src-backend-services-config)
 
 #### Src
 
